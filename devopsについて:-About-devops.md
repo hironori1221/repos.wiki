@@ -54,6 +54,14 @@ Wrong thinking about adoption.
 * Discard people with automation
 * Think devops is the only optimal solution
 
+# 必要としている理由:Necessity
+## なぜ早くリリースする必要があるのか
+* 良いものをどんどん広げていきたい
+* 失敗したらすぐに修正できる
+* 環境がものすごいスピードで変化する(産業革命中)
+
+
+## なぜ安全に作る必要があるのか
 
 
 # 用語
