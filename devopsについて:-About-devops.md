@@ -30,12 +30,29 @@ Update on development environment culture.
 * 環境を使う人が非プログラマ
 * 概念が難しい
 * デスマーチを経験していない
+* 仕事の壁
 
 Probable causes that hinder adoption.
 * The idea that not change is stability
 * People who use the environment are no programmers
 * Difficult concept
 * Have not experienced Death March
+* Work border
+
+# 間違った考え : Wrong idea
+導入に対する間違った考え方
+* 今までの文化を否定する
+* 利益第一主義
+* スピード重視
+* 自動化で人を捨てる
+* devopsのみが最適解と考える
+
+Wrong thinking about adoption.
+* Deny the traditional culture
+* Profit first
+* Emphasis on speed
+* Discard people with automation
+* Think devops is the only optimal solution
 
 
 
