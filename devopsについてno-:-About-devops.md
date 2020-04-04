@@ -1,9 +1,13 @@
-# 目的
+# 目的(Purpose)
 役に立つものを、安全に早く作ってリリースする。
-# ターゲット
-ソフトメインだが、特にカテゴリを絞る必要はない。ハードでも、インフラでも、社会でも。
-# 何をする？
-開発環境の文化アップデート
+
+(Produce and release useful things safely and quickly.)
+# ターゲット(Target)
+ソフトメインだが、特にカテゴリを絞る必要はない。ハードでも、組織でも、教育でも、社会でも。
+
+Although mainly software, no need to narrow down categories.Hardware,organization,education,and society.
+# 何をする？(What to do?)
+開発環境の文化アップデートUpdate on development environment culture
 * 人間の尊重 : 当たり前のことができてなかっただけ
 * 継続学習環境 : 便利になった考え方、仕組みを取り入れてどんどん良くする
 * 変化を推奨 : 改善が怖くないようにする
