@@ -68,7 +68,7 @@ Wrong thinking about adoption.
 
 ## Why we need to release early
 * I want to spread good things more and more
-* If it fails, you can fix it immediately
+* If it fails, we can fix it immediately
 * Because the environment is changing at a tremendous rate(During the industrial revolution)
 
 ## Why we need to release safely
