@@ -1,19 +1,40 @@
-# 目的(Purpose)
+# 目的:Purpose
 役に立つものを、安全に早く作ってリリースする。
 
-(Produce and release useful things safely and quickly.)
-# ターゲット(Target)
+Produce and release useful things safely and quickly.
+
+# ターゲット:Target
 ソフトメインだが、特にカテゴリを絞る必要はない。ハードでも、組織でも、教育でも、社会でも。
 
 Although mainly software, no need to narrow down categories.Hardware,organization,education,and society.
-# 何をする？(What to do?)
-開発環境の文化アップデートUpdate on development environment culture
-* 人間の尊重 : 当たり前のことができてなかっただけ
+
+# 何をする？:What to do?
+開発環境の文化アップデート
+* 人間の尊重 : 当たり前のことができてなかっただけ(法律に書いている)
 * 継続学習環境 : 便利になった考え方、仕組みを取り入れてどんどん良くする
 * 変化を推奨 : 改善が怖くないようにする
 * 時間を作るための自動化 : 機械でできるものは、機械におまかせ
-# 障害となるもの
-歴史や経験のデメリットでアップデートの障害となる
+
+Update on development environment culture.
+* Respect for humans : We can't do anything for granted.(Written in the law)
+* Continuous learning environment : Take in useful things more and more.
+* Recommend change : Don't be afraid of improvement.
+* Automation to make time : What you can do with a machine, leave it to the machine.
+
+# 障害となるもの:Obstacles
+導入を阻害する推定原因
+* 変化しない事が安定という考え
+* 環境を使う人が非プログラマ
+* 概念が難しい
+* デスマーチを経験していない
+
+Probable causes that hinder adoption.
+* The idea that not change is stability
+* People who use the environment are no programmers
+* Difficult concept
+* Have not experienced Death March
+
+
 
 # 用語
 ## ソフトウェア開発手法
