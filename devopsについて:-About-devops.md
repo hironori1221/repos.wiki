@@ -67,7 +67,7 @@ Wrong thinking about adoption.
 * 仕事帰りに車が動かなくなって許せるか
 
 ## Why we need to release early
-* I want to spread good things more and more
+* we want to spread good things more and more
 * If it fails, we can fix it immediately
 * Because the environment is changing at a tremendous rate(During the industrial revolution)
 
