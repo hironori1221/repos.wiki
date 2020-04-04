@@ -57,11 +57,26 @@ Wrong thinking about adoption.
 # 必要としている理由:Necessity
 ## なぜ早くリリースする必要があるのか
 * 良いものをどんどん広げていきたい
-* 失敗したらすぐに修正できる
+* 失敗してもすぐに修正できる
 * 環境がものすごいスピードで変化する(産業革命中)
 
 
 ## なぜ安全に作る必要があるのか
+* 旅行の日に電車が止まる状況が許せるか
+* 欲しいゲームの発売日にダウンロード出来ない状況が許せるか
+* 仕事帰りに車が動かなくなって許せるか
+
+## Why we need to release early
+* I want to spread good things more and more
+* If it fails, you can fix it immediately
+* Because the environment is changing at a tremendous rate(During the industrial revolution)
+
+## Why we need to release safely
+* Travel day, Can you allow the situation where the train stops?
+* Game release day, Can you allow the situation where downloading is not possible?
+* On the way home from work, Can you allow the situation where your car stops?
+
+
 
 
 # 用語
@@ -69,7 +84,7 @@ Wrong thinking about adoption.
 * アーティファクト（成果物）の仕様作成
 * 開発と、コード仕様が従っていることの確認
 * エンドユーザーや本番環境へのコードデプロイ
-ウォーターフォール
+ウォーターフォール許容できるか
 アジャイル
 スクラム
 運用手法
